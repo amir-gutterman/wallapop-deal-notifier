@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "4z48do1dmvjy",
+    "title": "Alocasia Jacklyn pequeña",
+    "price": 8.0,
+    "currency": "EUR",
+    "city": "Madrid",
+    "distance_km": 2.0,
+    "reserved": false,
+    "shippable": true,
+    "url": "https://es.wallapop.com/item/alocasia-jacklyn-pequena-1329827186",
+    "created_at": 1796061069203,
+    "search": "alocasia",
+    "reasons": [
+      "<= max €20",
+      "40% below median €19"
+    ],
+    "is_new": true
+  }
+]
