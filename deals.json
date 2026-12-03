@@ -1,19 +1,35 @@
 [
   {
-    "id": "x6qqrlpywo6y",
-    "title": "Alocasia Scalprum",
-    "price": 14.9,
+    "id": "ejkm14r87pzx",
+    "title": "Alocasia frydek variegata pequeña",
+    "price": 10.0,
     "currency": "EUR",
     "city": "Madrid",
-    "distance_km": 0.1,
+    "distance_km": 2.0,
     "reserved": false,
     "shippable": true,
-    "url": "https://es.wallapop.com/item/alocasia-scalprum-1330049942",
-    "created_at": 1796125077542,
+    "url": "https://es.wallapop.com/item/alocasia-frydek-variegata-pequena-1330577095",
+    "created_at": 1796229987740,
     "search": "alocasia",
     "reasons": [
-      "<= max €20",
-      "40% below median €30"
+      "<= max €20"
+    ],
+    "is_new": true
+  },
+  {
+    "id": "9jdwg52m396k",
+    "title": "Macetero con Autorriego para Alocasia",
+    "price": 17.5,
+    "currency": "EUR",
+    "city": "Madrid",
+    "distance_km": 0.5,
+    "reserved": false,
+    "shippable": true,
+    "url": "https://es.wallapop.com/item/macetero-con-autorriego-para-alocasia-1330815112",
+    "created_at": 1796297789144,
+    "search": "alocasia",
+    "reasons": [
+      "<= max €20"
     ],
     "is_new": true
   }
