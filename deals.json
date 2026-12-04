@@ -1,35 +1,37 @@
 [
   {
-    "id": "ejkm14r87pzx",
-    "title": "Alocasia frydek variegata pequeña",
-    "price": 10.0,
+    "id": "xzoger4qmwj9",
+    "title": "Alocasia Ninja pequeña",
+    "price": 8.0,
     "currency": "EUR",
     "city": "Madrid",
     "distance_km": 2.0,
     "reserved": false,
     "shippable": true,
-    "url": "https://es.wallapop.com/item/alocasia-frydek-variegata-pequena-1330577095",
-    "created_at": 1796229987740,
+    "url": "https://es.wallapop.com/item/alocasia-ninja-pequena-1331329357",
+    "created_at": 1796413774950,
     "search": "alocasia",
     "reasons": [
-      "<= max €20"
+      "<= max €20",
+      "40% below median €25"
     ],
     "is_new": true
   },
   {
-    "id": "9jdwg52m396k",
-    "title": "Macetero con Autorriego para Alocasia",
-    "price": 17.5,
+    "id": "qjwrmp5vwg6o",
+    "title": "Alocasia Jacklyn pequeña",
+    "price": 8.0,
     "currency": "EUR",
     "city": "Madrid",
-    "distance_km": 0.5,
+    "distance_km": 2.0,
     "reserved": false,
     "shippable": true,
-    "url": "https://es.wallapop.com/item/macetero-con-autorriego-para-alocasia-1330815112",
-    "created_at": 1796297789144,
+    "url": "https://es.wallapop.com/item/alocasia-jacklyn-pequena-1331313829",
+    "created_at": 1796411122042,
     "search": "alocasia",
     "reasons": [
-      "<= max €20"
+      "<= max €20",
+      "40% below median €25"
     ],
     "is_new": true
   }
